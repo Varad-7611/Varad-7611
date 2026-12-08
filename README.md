@@ -43,17 +43,27 @@
 
 ## 📊 GitHub Analytics
 
-<p align="center">
-  <a href="https://github.com/Varad-7611">
-    <img height="180em" src="https://github-readme-stats-eight-theta.vercel.app/api?username=Varad-7611&cache_seconds=7200&layout=compact&theme=nightowl&border_radius=10" alt="Varad-7611's GitHub Stats" />
-</p>
-<p align="center">
-  </a>
-  <img src="https://streak-stats.demolab.com/?user=Varad-7611&theme=nightowl&hide_border=true&cache_seconds=86400" alt="Varad-7611's GitHub Streak" width="49%" />
-</p>
-
-
 <p align="center"> <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Varad-7611&theme=tokyonight" /> </p>
+
+<p align="center">
+  <img
+    width="38%"
+    src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Varad-7611&theme=tokyonight"
+    alt="GitHub statistics"
+  />
+  <img
+    width="38%"
+    src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Varad-7611&theme=tokyonight"
+    alt="Languages by repository"
+  />
+</p>
+
+<p align="center">
+  <img
+    src="https://github-readme-streak-stats.herokuapp.com/?user=Varad-7611&theme=tokyonight&hide_border=true"
+    alt="GitHub contribution streak"
+  />
+</p>
 
 
 ---
