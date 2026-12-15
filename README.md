@@ -42,8 +42,13 @@
 
 ## 📊 GitHub Analytics
 
-<p align="center"> <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Varad-7611&theme=tokyonight" /> </p>
 
+<!-- GitHub Profile Summary -->
+<p align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Varad-7611&theme=tokyonight" />
+</p>
+
+<!-- GitHub Stats and Repository Languages -->
 <p align="center">
   <img
     width="38%"
@@ -51,18 +56,21 @@
     alt="GitHub statistics"
   />
   <img
-    width="38%"
-    src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Varad-7611&theme=tokyonight"
-    alt="Languages by repository"
+    width="35.5%"
+    src="https://github-readme-stats.vercel.app/api/top-langs/?username=Varad-7611&layout=compact&langs_count=8&theme=tokyonight&hide_border=true"
+    alt="Top Languages"
   />
 </p>
 
+
+<!-- GitHub Contribution Streak -->
 <p align="center">
   <img
     src="https://github-readme-streak-stats.herokuapp.com/?user=Varad-7611&theme=tokyonight&hide_border=true"
     alt="GitHub contribution streak"
   />
 </p>
+
 
 
 ---
